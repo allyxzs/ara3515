@@ -1,0 +1,33 @@
+{
+ "n": 3515,
+ "name": "ISO & Noise Shoot Planner",
+ "function": "plans a high-ISO frames session: total time with buffer, frames per setup and shooting pace",
+ "palette": "#a78bfa",
+ "layout": "grid",
+ "port": 35150,
+ "defaults": [
+  150.0,
+  6.0,
+  8.0,
+  10.0
+ ],
+ "result": [
+  52.8,
+  25.0,
+  4.8,
+  170.45
+ ],
+ "inputs": [
+  "Frames planned",
+  "Setups / scenes",
+  "Minutes per setup",
+  "Buffer (%)"
+ ],
+ "outputs": [
+  "Session minutes (with buffer)",
+  "Frames per setup",
+  "Buffer minutes",
+  "Frames per hour"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"34\" cy=\"34\" r=\"7\" fill=\"#a78bfa\"/><circle cx=\"66\" cy=\"26\" r=\"5\" fill=\"#a78bfa\" opacity=\".6\"/><circle cx=\"92\" cy=\"44\" r=\"8\" fill=\"#a78bfa\" opacity=\".8\"/><circle cx=\"44\" cy=\"66\" r=\"6\" fill=\"#a78bfa\" opacity=\".7\"/><circle cx=\"78\" cy=\"80\" r=\"7\" fill=\"#a78bfa\"/><circle cx=\"28\" cy=\"94\" r=\"5\" fill=\"#a78bfa\" opacity=\".5\"/><circle cx=\"98\" cy=\"98\" r=\"4\" fill=\"#a78bfa\" opacity=\".6\"/></svg>"
+}
